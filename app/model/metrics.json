@@ -1,0 +1,23 @@
+{
+ "n": 429,
+ "gauss": {
+  "0.5": {
+   "recall": 0.729,
+   "precision": 0.719
+  },
+  "tuned": {
+   "recall": 0.85,
+   "precision": 0.682
+  }
+ },
+ "baseline": {
+  "0.5": {
+   "recall": 0.757,
+   "precision": 0.74
+  },
+  "tuned": {
+   "recall": 0.855,
+   "precision": 0.678
+  }
+ }
+}
