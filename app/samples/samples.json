@@ -1,0 +1,32 @@
+[
+ {
+  "file": "ISIC_0033037.jpg",
+  "title": "Melanoma",
+  "dx": "Melanoma",
+  "label": 1
+ },
+ {
+  "file": "ISIC_0025332.jpg",
+  "title": "Nevus (tahi lalat)",
+  "dx": "Nevus, bukan melanoma",
+  "label": 0
+ },
+ {
+  "file": "ISIC_0026243.jpg",
+  "title": "Nevus tertutup rambut",
+  "dx": "Nevus, bukan melanoma",
+  "label": 0
+ },
+ {
+  "file": "ISIC_0026475.jpg",
+  "title": "Melanoma yang terlewat model",
+  "dx": "Melanoma",
+  "label": 1
+ },
+ {
+  "file": "ISIC_0066051.jpg",
+  "title": "Bukan melanoma, tetapi ditandai",
+  "dx": "Karsinoma sel basal, bukan melanoma",
+  "label": 0
+ }
+]
